@@ -1,0 +1,24 @@
+{
+  "name": "tsv-eitlbrunn-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Vereins-App des TSV Eitlbrunn e. V. (Android & iOS via Capacitor, zusätzlich als Web-App/PWA nutzbar)",
+  "scripts": {
+    "serve": "npx http-server www -p 8080 -c-1",
+    "assets": "npx @capacitor/assets generate --iconBackgroundColor '#111111' --splashBackgroundColor '#111111'",
+    "add:android": "npx cap add android",
+    "add:ios": "npx cap add ios",
+    "sync": "npx cap sync",
+    "android": "npx cap open android",
+    "ios": "npx cap open ios"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/core": "^7.0.0",
+    "@capacitor/ios": "^7.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "^7.0.0"
+  }
+}

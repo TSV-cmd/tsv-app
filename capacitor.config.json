@@ -1,0 +1,9 @@
+{
+  "appId": "de.tsveitlbrunn.app",
+  "appName": "TSV Eitlbrunn",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "backgroundColor": "#111111"
+}

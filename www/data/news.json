@@ -1,0 +1,4 @@
+{
+  "_hinweis": "Optional: zusätzliche Meldungen, die NICHT auf der Webseite stehen (z. B. 'Training fällt heute aus'). Sie erscheinen in der App ganz oben. Felder: id (eindeutig), datum (JJJJ-MM-TT), sparte (verein|fitness|stocksport|karate|fussball), titel, text, link (optional). Alles andere kommt automatisch von tsveitlbrunn.de.",
+  "news": []
+}
