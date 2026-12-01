@@ -296,7 +296,8 @@ def main():
                 "pfad": p,
                 "sparte": sp or "verein",
             })
-    feed = [x for x in all_posts if not x["pfad"].startswith(NO_FEED) and "trainingszeit" not in x["pfad"].lower()]
+    feed = [x for x in all_posts if not x["pfad"].startswith(NO_FEED)
+            and not any(w in x["pfad"].lower() for w in ("trainingszeit", "ansprechpartner", "trainer", "satzung", "beitrag"))]
     feed.sort(key=lambda x: -x["_ts"])
     sparten = {}
     for x in sorted(all_posts, key=lambda x: -x["_ts"]):
