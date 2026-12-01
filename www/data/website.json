@@ -392,20 +392,6 @@
    "sparte": "stocksport"
   },
   {
-   "id": "ea60f180fc3e",
-   "titel": "",
-   "text": "Karate - Trainer\n\nTheo Bielmeier",
-   "bilder": [
-    "https://image.jimcdn.com/app/cms/image/transf/dimension=154x1024:format=jpg/path/s4c819f24fd633919/image/i80d9af2ea35edc30/version/1767705326/image.jpg"
-   ],
-   "links": [],
-   "datum": "2026-01-06",
-   "seite": "Ansprechpartner",
-   "url": "https://www.tsveitlbrunn.de/abteilungen/karate/trainer-abteilungsleiter/",
-   "pfad": "/abteilungen/karate/trainer-abteilungsleiter/",
-   "sparte": "karate"
-  },
-  {
    "id": "77790166111a",
    "titel": "Dan-Prüfung von Lutz Roman zum 6.Dan Karate + 5.Dan Kubodo",
    "text": "Lutz Roman 6.Dan: Unterste Reihe in der Mitte; Theo Bielmeier: Oben 2. v. L\n\nStilrichtungsleiter Bresele Horst 7.Dan-Karate: Oben Mitte; Josef Niklas 6.Dan: Oben r. neben Bresele Horst",
@@ -460,20 +446,6 @@
    "seite": "Bildergalerie aus dem Training",
    "url": "https://www.tsveitlbrunn.de/abteilungen/karate/bildergalerie/",
    "pfad": "/abteilungen/karate/bildergalerie/",
-   "sparte": "karate"
-  },
-  {
-   "id": "8f8f5229a077",
-   "titel": "",
-   "text": "Karate Trainer\n\nLutz Roman\n\n0170 / 38 16 650",
-   "bilder": [
-    "https://image.jimcdn.com/app/cms/image/transf/dimension=165x1024:format=jpg/path/s4c819f24fd633919/image/if5d2ecfe7e100fd1/version/1767697298/image.jpg"
-   ],
-   "links": [],
-   "datum": "2026-01-06",
-   "seite": "Ansprechpartner",
-   "url": "https://www.tsveitlbrunn.de/abteilungen/karate/trainer-abteilungsleiter/",
-   "pfad": "/abteilungen/karate/trainer-abteilungsleiter/",
    "sparte": "karate"
   },
   {
@@ -647,6 +619,34 @@
    "url": "https://www.tsveitlbrunn.de/",
    "pfad": "/",
    "sparte": "verein"
+  },
+  {
+   "id": "eaa355a51ad2",
+   "titel": "",
+   "text": "",
+   "bilder": [
+    "https://image.jimcdn.com/app/cms/image/transf/none/path/s4c819f24fd633919/image/i5bee85022b10d3cc/version/1579521325/image.png"
+   ],
+   "links": [],
+   "datum": "2020-01-20",
+   "seite": "Gut zu Wissen",
+   "url": "https://www.tsveitlbrunn.de/abteilungen/karate/information-zu-karate/",
+   "pfad": "/abteilungen/karate/information-zu-karate/",
+   "sparte": "karate"
+  },
+  {
+   "id": "cb64dcd8f6f7",
+   "titel": "",
+   "text": "Karate\n\nist die hohe Kunst des unbewaffneten Kampfes und ein ausgezeichnetes System für Fitness und Körperbeherrschung. Das Training fördert die Gesundheit, führt zur Geschmeidigkeit des Körpers und\nzu Beweglichkeit und Wachsamkeit des Geistes.\n\nDurch Karate werden alle körperlichen und geistigen Kräfte angesprochen. Kopf, Hände, Knie, Füße und Ellbogen werden trainiert und gekräftigt, so dass sie auch Waffen darstellen können, mit\ndenen man sich in einer Notsituation höchst wirksam verteidigen kann. Es muss jedoch betont werden, dass Karate bei aller Effektivität keine \"Wunderwaffe\" ist und nicht gegen alle mögliche\nGefahren schützen kann.\n\nEs gibt weltweit sehr viele Karate-Stile und -Techniken. Dieser Stil nennt sich \"Shorin Ryu Siu Sin Kan\" und hat seine Wurzeln in Okinawa, einer Insel südlich von Japan, und in Malaysia. Für\neinen Fortgeschrittenen spielt es allerdings eine geringe Rolle, in welchem Stil er mit Karate begonnen hat.\n\nKarate wurde früher häufig als geheimnisvolle, Bretter durchschlagende Kunst des Tötens angesehen - eine Vorstellung, die allmählich verschwindet, weil man das wahre Wesen der Kampfkunst\nerkannt hat. Karate ist eine friedfertige Kunst zur Schulung des eigenen Geistes und bestens geeignet, dem täglichen Stress entgegen zu wirken und den Körper topfit zu machen. Das Training\nvon Karate steigert allgemein das Wohlbefinden, kräftigt die Gesundheit und gibt Selbstvertrauen.",
+   "bilder": [
+    "https://image.jimcdn.com/app/cms/image/transf/none/path/s4c819f24fd633919/image/i4daa3c5dfa302ec0/version/1579521309/image.png"
+   ],
+   "links": [],
+   "datum": "2020-01-20",
+   "seite": "Gut zu Wissen",
+   "url": "https://www.tsveitlbrunn.de/abteilungen/karate/information-zu-karate/",
+   "pfad": "/abteilungen/karate/information-zu-karate/",
+   "sparte": "karate"
   }
  ],
  "sparten": {
