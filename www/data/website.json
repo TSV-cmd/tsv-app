@@ -1,6 +1,6 @@
 {
  "quelle": "https://www.tsveitlbrunn.de",
- "seiten": 32,
+ "seiten": 31,
  "feed": [
   {
    "id": "0b1464e4a720",
@@ -376,22 +376,6 @@
    "sparte": "verein"
   },
   {
-   "id": "882f2e740f8d",
-   "titel": "",
-   "text": "",
-   "bilder": [
-    "https://image.jimcdn.com/app/cms/image/transf/dimension=683x10000:format=png/path/s4c819f24fd633919/image/ib4ae18d96ba8bfac/version/1768144755/image.png",
-    "https://image.jimcdn.com/app/cms/image/transf/dimension=1920x400:format=jpg/path/s4c819f24fd633919/image/i771bd0490f8f216a/version/1768145127/image.jpg",
-    "https://image.jimcdn.com/app/cms/image/transf/dimension=1920x400:format=png/path/s4c819f24fd633919/image/i93c0324fdd6625cb/version/1768145127/image.png"
-   ],
-   "links": [],
-   "datum": "2026-01-11",
-   "seite": "Eisstockabteilung",
-   "url": "https://www.tsveitlbrunn.de/abteilungen/stocksport/",
-   "pfad": "/abteilungen/stocksport/",
-   "sparte": "stocksport"
-  },
-  {
    "id": "77790166111a",
    "titel": "Dan-Prüfung von Lutz Roman zum 6.Dan Karate + 5.Dan Kubodo",
    "text": "Lutz Roman 6.Dan: Unterste Reihe in der Mitte; Theo Bielmeier: Oben 2. v. L\n\nStilrichtungsleiter Bresele Horst 7.Dan-Karate: Oben Mitte; Josef Niklas 6.Dan: Oben r. neben Bresele Horst",
@@ -647,6 +631,18 @@
    "url": "https://www.tsveitlbrunn.de/abteilungen/karate/information-zu-karate/",
    "pfad": "/abteilungen/karate/information-zu-karate/",
    "sparte": "karate"
+  },
+  {
+   "id": "94963a49a59f",
+   "titel": "Ansprechpartnerin:",
+   "text": "Jacqueline Stuber\n\nTel.: 015753651325\n\nIn unseren Stunden erwartet dich ein abwechslungsreiches Training zur Kräftigung der Körpermitte, Verbesserung der Haltung und Förderung deines Wohlbefindens. Ob Anfänger oder Fortgeschrittene –\njede*r ist herzlich willkommen!\n\nKomm vorbei, entdecke die wohltuende Wirkung von Pilates und genieße eine Stunde nur für dich.\nWir freuen uns auf dich!",
+   "bilder": [],
+   "links": [],
+   "datum": null,
+   "seite": "NEU: Pilates beim TSV Eitlbrunn – in Kooperation mit dem FSV Steinsberg",
+   "url": "https://www.tsveitlbrunn.de/abteilungen/fitness/pilates/",
+   "pfad": "/abteilungen/fitness/pilates/",
+   "sparte": "fitness"
   }
  ],
  "sparten": {
@@ -1029,22 +1025,6 @@
     "seite": "Unsere Moarschaften im Spielbetrieb",
     "url": "https://www.tsveitlbrunn.de/abteilungen/stocksport/mannschaften/",
     "pfad": "/abteilungen/stocksport/mannschaften/",
-    "sparte": "stocksport"
-   },
-   {
-    "id": "882f2e740f8d",
-    "titel": "",
-    "text": "",
-    "bilder": [
-     "https://image.jimcdn.com/app/cms/image/transf/dimension=683x10000:format=png/path/s4c819f24fd633919/image/ib4ae18d96ba8bfac/version/1768144755/image.png",
-     "https://image.jimcdn.com/app/cms/image/transf/dimension=1920x400:format=jpg/path/s4c819f24fd633919/image/i771bd0490f8f216a/version/1768145127/image.jpg",
-     "https://image.jimcdn.com/app/cms/image/transf/dimension=1920x400:format=png/path/s4c819f24fd633919/image/i93c0324fdd6625cb/version/1768145127/image.png"
-    ],
-    "links": [],
-    "datum": "2026-01-11",
-    "seite": "Eisstockabteilung",
-    "url": "https://www.tsveitlbrunn.de/abteilungen/stocksport/",
-    "pfad": "/abteilungen/stocksport/",
     "sparte": "stocksport"
    },
    {
