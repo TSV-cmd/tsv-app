@@ -1,6 +1,6 @@
 {
  "quelle": "https://www.tsveitlbrunn.de",
- "seiten": 32,
+ "seiten": 31,
  "feed": [
   {
    "id": "0b1464e4a720",
@@ -1107,13 +1107,5 @@
    }
   ]
  },
- "trainingszeiten": {
-  "karate": [
-   {
-    "titel": "Trainingszeiten im TSV-Sportheim Eitlbrunn",
-    "url": "https://www.tsveitlbrunn.de/abteilungen/karate/trainingszeiten/",
-    "text": "Sportheim TSV Eitlbrunn\n\nMontag: 18:30 bis 20:00\n\nTurnhalle FSV-Steinberg\n\nMittwoch: 19:00 bis 20:30\n\n.... wir freuen uns auf Euch,\n\nKontakt siehe \"Trainer\"."
-   }
-  ]
- }
+ "trainingszeiten": {}
 }
