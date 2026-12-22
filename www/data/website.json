@@ -3,6 +3,20 @@
  "seiten": 32,
  "feed": [
   {
+   "id": "b3e316be5847",
+   "titel": "",
+   "text": "",
+   "bilder": [
+    "https://image.jimcdn.com/app/cms/image/transf/dimension=683x10000:format=jpg/path/s4c819f24fd633919/image/i92be693a266993b9/version/1797919738/image.jpg"
+   ],
+   "links": [],
+   "datum": "2026-12-22",
+   "seite": "Aktuelles & Termine der Eisstockabteilung",
+   "url": "https://www.tsveitlbrunn.de/abteilungen/stocksport/aktuelles-termine/",
+   "pfad": "/abteilungen/stocksport/aktuelles-termine/",
+   "sparte": "stocksport"
+  },
+  {
    "id": "0b1464e4a720",
    "titel": "",
    "text": "",
@@ -239,35 +253,6 @@
    "url": "https://www.tsveitlbrunn.de/abteilungen/",
    "pfad": "/abteilungen/",
    "sparte": "verein"
-  },
-  {
-   "id": "da1aa31b4749",
-   "titel": "",
-   "text": "",
-   "bilder": [
-    "https://image.jimcdn.com/app/cms/image/transf/dimension=683x10000:format=png/path/s4c819f24fd633919/image/i06a1689f45bebcfd/version/1769581740/image.png"
-   ],
-   "links": [],
-   "datum": "2026-01-28",
-   "seite": "Aktuelle Termine der Eisstockabteilung",
-   "url": "https://www.tsveitlbrunn.de/abteilungen/stocksport/aktuelles-termine/",
-   "pfad": "/abteilungen/stocksport/aktuelles-termine/",
-   "sparte": "stocksport"
-  },
-  {
-   "id": "d9d5e3a7b49e",
-   "titel": "",
-   "text": "",
-   "bilder": [
-    "https://image.jimcdn.com/app/cms/image/transf/dimension=683x10000:format=png/path/s4c819f24fd633919/image/i201da205295e7013/version/1769581697/image.png",
-    "https://image.jimcdn.com/app/cms/image/transf/none/path/s4c819f24fd633919/image/i9cc6c886538ea6fc/version/1769338485/image.png"
-   ],
-   "links": [],
-   "datum": "2026-01-28",
-   "seite": "Aktuelle Termine der Eisstockabteilung",
-   "url": "https://www.tsveitlbrunn.de/abteilungen/stocksport/aktuelles-termine/",
-   "pfad": "/abteilungen/stocksport/aktuelles-termine/",
-   "sparte": "stocksport"
   },
   {
    "id": "8e52a7b42937",
@@ -647,9 +632,95 @@
    "url": "https://www.tsveitlbrunn.de/abteilungen/karate/information-zu-karate/",
    "pfad": "/abteilungen/karate/information-zu-karate/",
    "sparte": "karate"
+  },
+  {
+   "id": "94963a49a59f",
+   "titel": "Ansprechpartnerin:",
+   "text": "Jacqueline Stuber\n\nTel.: 015753651325\n\nIn unseren Stunden erwartet dich ein abwechslungsreiches Training zur Kräftigung der Körpermitte, Verbesserung der Haltung und Förderung deines Wohlbefindens. Ob Anfänger oder Fortgeschrittene –\njede*r ist herzlich willkommen!\n\nKomm vorbei, entdecke die wohltuende Wirkung von Pilates und genieße eine Stunde nur für dich.\nWir freuen uns auf dich!",
+   "bilder": [],
+   "links": [],
+   "datum": null,
+   "seite": "NEU: Pilates beim TSV Eitlbrunn – in Kooperation mit dem FSV Steinsberg",
+   "url": "https://www.tsveitlbrunn.de/abteilungen/fitness/pilates/",
+   "pfad": "/abteilungen/fitness/pilates/",
+   "sparte": "fitness"
   }
  ],
  "sparten": {
+  "stocksport": [
+   {
+    "id": "b3e316be5847",
+    "titel": "",
+    "text": "",
+    "bilder": [
+     "https://image.jimcdn.com/app/cms/image/transf/dimension=683x10000:format=jpg/path/s4c819f24fd633919/image/i92be693a266993b9/version/1797919738/image.jpg"
+    ],
+    "links": [],
+    "datum": "2026-12-22",
+    "seite": "Aktuelles & Termine der Eisstockabteilung",
+    "url": "https://www.tsveitlbrunn.de/abteilungen/stocksport/aktuelles-termine/",
+    "pfad": "/abteilungen/stocksport/aktuelles-termine/",
+    "sparte": "stocksport"
+   },
+   {
+    "id": "39a71943a558",
+    "titel": "1. Mannschaft erzielt 7. Platz in der Winter Bezirksoberliga",
+    "text": "Am 25.01.26 erreichte die 1. Mannschaft der Eisstock Abteilung einen hervorragenden 7.Platz in Eishalle Mitterteich. Nach 27 Begegnungen auf 2 Spieltagen zeigten die 4 Spieler Hackl Heribert,\nHackl Alexander, Stubenhofer Jochen und Müller Daniel eine tolle Leistung.\n\nEin wirklich guter Abschluss der Wintersaison für den TSV Eitlbrunn. Und Danke noch an unsere Sponsoren Fertigmontage Hackl, Maler Martin und Hackl Facility Management für die Ausrüstung.",
+    "bilder": [
+     "https://image.jimcdn.com/app/cms/image/transf/dimension=683x10000:format=jpg/path/s4c819f24fd633919/image/i0121292c21393385/version/1769451492/image.jpg"
+    ],
+    "links": [],
+    "datum": "2026-01-26",
+    "seite": "Unsere Moarschaften im Spielbetrieb",
+    "url": "https://www.tsveitlbrunn.de/abteilungen/stocksport/mannschaften/",
+    "pfad": "/abteilungen/stocksport/mannschaften/",
+    "sparte": "stocksport"
+   },
+   {
+    "id": "882f2e740f8d",
+    "titel": "",
+    "text": "",
+    "bilder": [
+     "https://image.jimcdn.com/app/cms/image/transf/dimension=683x10000:format=png/path/s4c819f24fd633919/image/ib4ae18d96ba8bfac/version/1768144755/image.png",
+     "https://image.jimcdn.com/app/cms/image/transf/dimension=1920x400:format=jpg/path/s4c819f24fd633919/image/i771bd0490f8f216a/version/1768145127/image.jpg",
+     "https://image.jimcdn.com/app/cms/image/transf/dimension=1920x400:format=png/path/s4c819f24fd633919/image/i93c0324fdd6625cb/version/1768145127/image.png"
+    ],
+    "links": [],
+    "datum": "2026-01-11",
+    "seite": "Eisstockabteilung",
+    "url": "https://www.tsveitlbrunn.de/abteilungen/stocksport/",
+    "pfad": "/abteilungen/stocksport/",
+    "sparte": "stocksport"
+   },
+   {
+    "id": "3320b43d7e21",
+    "titel": "2. Mannschaft steigt in die Bezirksoberliga auf!",
+    "text": "Die 2. Mannschaft der Eisstockabteilung des TSV hat bei den Meisterschaften auf Eis am 16.02.2020 in der Bezirksliga von 26 teilnehmenden Mannschaften den 1. Platz belegt und steigt somit in die\nBezirksoberliga auf!\n\nDie Moarschaft trat in folgender Besetzung an:\n\n•\n\nKammerl Heiner\n\n• Hackl Hans-Jürgen\n\n• Obermeier Klaus\n\n• Hackl Heribert\n\n• Lautenschlager Martin\n\nWir gratulieren ganz herzlich zu diesem großartigen Erfolg!",
+    "bilder": [
+     "https://image.jimcdn.com/app/cms/image/transf/none/path/s4c819f24fd633919/image/ib8bf489544c0e2f1/version/1581936958/image.jpg"
+    ],
+    "links": [],
+    "datum": "2020-02-17",
+    "seite": "Unsere Moarschaften im Spielbetrieb",
+    "url": "https://www.tsveitlbrunn.de/abteilungen/stocksport/mannschaften/",
+    "pfad": "/abteilungen/stocksport/mannschaften/",
+    "sparte": "stocksport"
+   },
+   {
+    "id": "acf45b919b22",
+    "titel": "3. Moarschaft verpasst den Aufstieg ganz knapp",
+    "text": "Die 3. Mannschaft der Eisstockabteilung des TSV hat bei den Meisterschaften auf Eis am 26. Januar in der Donauarena einen hervorragenden 3. Platz belegt, den Aufstieg in die nächst höhere\nSpielklasse aber denkbar knapp verpasst. Wir gratulieren dennoch zu diesem beachtlichen Ergebnis!",
+    "bilder": [
+     "https://image.jimcdn.com/app/cms/image/transf/dimension=683x10000:format=png/path/s4c819f24fd633919/image/i1e22c6850a09ea36/version/1580806252/image.png"
+    ],
+    "links": [],
+    "datum": "2020-02-04",
+    "seite": "Unsere Moarschaften im Spielbetrieb",
+    "url": "https://www.tsveitlbrunn.de/abteilungen/stocksport/mannschaften/",
+    "pfad": "/abteilungen/stocksport/mannschaften/",
+    "sparte": "stocksport"
+   }
+  ],
   "fitness": [
    {
     "id": "e00d275e6b11",
@@ -985,95 +1056,6 @@
     "url": "https://www.tsveitlbrunn.de/abteilungen/karate/aktuelles/",
     "pfad": "/abteilungen/karate/aktuelles/",
     "sparte": "karate"
-   }
-  ],
-  "stocksport": [
-   {
-    "id": "da1aa31b4749",
-    "titel": "",
-    "text": "",
-    "bilder": [
-     "https://image.jimcdn.com/app/cms/image/transf/dimension=683x10000:format=png/path/s4c819f24fd633919/image/i06a1689f45bebcfd/version/1769581740/image.png"
-    ],
-    "links": [],
-    "datum": "2026-01-28",
-    "seite": "Aktuelle Termine der Eisstockabteilung",
-    "url": "https://www.tsveitlbrunn.de/abteilungen/stocksport/aktuelles-termine/",
-    "pfad": "/abteilungen/stocksport/aktuelles-termine/",
-    "sparte": "stocksport"
-   },
-   {
-    "id": "d9d5e3a7b49e",
-    "titel": "",
-    "text": "",
-    "bilder": [
-     "https://image.jimcdn.com/app/cms/image/transf/dimension=683x10000:format=png/path/s4c819f24fd633919/image/i201da205295e7013/version/1769581697/image.png",
-     "https://image.jimcdn.com/app/cms/image/transf/none/path/s4c819f24fd633919/image/i9cc6c886538ea6fc/version/1769338485/image.png"
-    ],
-    "links": [],
-    "datum": "2026-01-28",
-    "seite": "Aktuelle Termine der Eisstockabteilung",
-    "url": "https://www.tsveitlbrunn.de/abteilungen/stocksport/aktuelles-termine/",
-    "pfad": "/abteilungen/stocksport/aktuelles-termine/",
-    "sparte": "stocksport"
-   },
-   {
-    "id": "39a71943a558",
-    "titel": "1. Mannschaft erzielt 7. Platz in der Winter Bezirksoberliga",
-    "text": "Am 25.01.26 erreichte die 1. Mannschaft der Eisstock Abteilung einen hervorragenden 7.Platz in Eishalle Mitterteich. Nach 27 Begegnungen auf 2 Spieltagen zeigten die 4 Spieler Hackl Heribert,\nHackl Alexander, Stubenhofer Jochen und Müller Daniel eine tolle Leistung.\n\nEin wirklich guter Abschluss der Wintersaison für den TSV Eitlbrunn. Und Danke noch an unsere Sponsoren Fertigmontage Hackl, Maler Martin und Hackl Facility Management für die Ausrüstung.",
-    "bilder": [
-     "https://image.jimcdn.com/app/cms/image/transf/dimension=683x10000:format=jpg/path/s4c819f24fd633919/image/i0121292c21393385/version/1769451492/image.jpg"
-    ],
-    "links": [],
-    "datum": "2026-01-26",
-    "seite": "Unsere Moarschaften im Spielbetrieb",
-    "url": "https://www.tsveitlbrunn.de/abteilungen/stocksport/mannschaften/",
-    "pfad": "/abteilungen/stocksport/mannschaften/",
-    "sparte": "stocksport"
-   },
-   {
-    "id": "882f2e740f8d",
-    "titel": "",
-    "text": "",
-    "bilder": [
-     "https://image.jimcdn.com/app/cms/image/transf/dimension=683x10000:format=png/path/s4c819f24fd633919/image/ib4ae18d96ba8bfac/version/1768144755/image.png",
-     "https://image.jimcdn.com/app/cms/image/transf/dimension=1920x400:format=jpg/path/s4c819f24fd633919/image/i771bd0490f8f216a/version/1768145127/image.jpg",
-     "https://image.jimcdn.com/app/cms/image/transf/dimension=1920x400:format=png/path/s4c819f24fd633919/image/i93c0324fdd6625cb/version/1768145127/image.png"
-    ],
-    "links": [],
-    "datum": "2026-01-11",
-    "seite": "Eisstockabteilung",
-    "url": "https://www.tsveitlbrunn.de/abteilungen/stocksport/",
-    "pfad": "/abteilungen/stocksport/",
-    "sparte": "stocksport"
-   },
-   {
-    "id": "3320b43d7e21",
-    "titel": "2. Mannschaft steigt in die Bezirksoberliga auf!",
-    "text": "Die 2. Mannschaft der Eisstockabteilung des TSV hat bei den Meisterschaften auf Eis am 16.02.2020 in der Bezirksliga von 26 teilnehmenden Mannschaften den 1. Platz belegt und steigt somit in die\nBezirksoberliga auf!\n\nDie Moarschaft trat in folgender Besetzung an:\n\n•\n\nKammerl Heiner\n\n• Hackl Hans-Jürgen\n\n• Obermeier Klaus\n\n• Hackl Heribert\n\n• Lautenschlager Martin\n\nWir gratulieren ganz herzlich zu diesem großartigen Erfolg!",
-    "bilder": [
-     "https://image.jimcdn.com/app/cms/image/transf/none/path/s4c819f24fd633919/image/ib8bf489544c0e2f1/version/1581936958/image.jpg"
-    ],
-    "links": [],
-    "datum": "2020-02-17",
-    "seite": "Unsere Moarschaften im Spielbetrieb",
-    "url": "https://www.tsveitlbrunn.de/abteilungen/stocksport/mannschaften/",
-    "pfad": "/abteilungen/stocksport/mannschaften/",
-    "sparte": "stocksport"
-   },
-   {
-    "id": "acf45b919b22",
-    "titel": "3. Moarschaft verpasst den Aufstieg ganz knapp",
-    "text": "Die 3. Mannschaft der Eisstockabteilung des TSV hat bei den Meisterschaften auf Eis am 26. Januar in der Donauarena einen hervorragenden 3. Platz belegt, den Aufstieg in die nächst höhere\nSpielklasse aber denkbar knapp verpasst. Wir gratulieren dennoch zu diesem beachtlichen Ergebnis!",
-    "bilder": [
-     "https://image.jimcdn.com/app/cms/image/transf/dimension=683x10000:format=png/path/s4c819f24fd633919/image/i1e22c6850a09ea36/version/1580806252/image.png"
-    ],
-    "links": [],
-    "datum": "2020-02-04",
-    "seite": "Unsere Moarschaften im Spielbetrieb",
-    "url": "https://www.tsveitlbrunn.de/abteilungen/stocksport/mannschaften/",
-    "pfad": "/abteilungen/stocksport/mannschaften/",
-    "sparte": "stocksport"
    }
   ],
   "fussball": [
